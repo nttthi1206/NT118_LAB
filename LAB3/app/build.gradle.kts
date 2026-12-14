@@ -4,13 +4,13 @@ plugins {
 }
 
 android {
-    namespace = "com.nguyenthitrangthi.lab3"
+    namespace = "com.nguyenthitrangthi.lab4"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "com.nguyenthitrangthi.lab3"
+        applicationId = "com.nguyenthitrangthi.lab4"
         minSdk = 24
         targetSdk = 37
         versionCode = 1
@@ -37,6 +37,9 @@ android {
 }
 
 dependencies {
+    implementation(libs.androidx.appcompat)
+    implementation(libs.androidx.recyclerview)
+    implementation(libs.androidx.cardview)
     implementation(platform(libs.androidx.compose.bom))
     implementation(libs.androidx.activity.compose)
     implementation(libs.androidx.compose.material3)

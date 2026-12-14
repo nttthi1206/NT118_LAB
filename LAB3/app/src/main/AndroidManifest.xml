@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:tools="http://schemas.android.com/tools">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
     <application
         android:allowBackup="true"
@@ -10,19 +9,34 @@
         android:label="@string/app_name"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
-        android:theme="@style/Theme.LAB3">
+        android:theme="@style/Theme.LAB4">
+
+        <!-- Màn hình chính trang đầu tiên (MainActivity) -->
         <activity
             android:name=".MainActivity"
             android:exported="true"
-            android:label="@string/app_name"
-            android:theme="@style/Theme.LAB3"
-            android:windowSoftInputMode="adjustResize">
+            android:label="@string/app_name">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
-
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <!-- Màn hình Nội dung II (NDIIActivity) -->
+        <activity
+            android:name=".NDII.NDIIActivity"
+            android:exported="false" />
+
+        <!-- Màn hình Nội dung III (NDIIIActivity) -->
+        <activity
+            android:name=".NDIII.NDIIIActivity"
+            android:exported="false" />
+
+        <!-- Màn hình chi tiết Nội dung III (NDIIIDetailActivity) -->
+        <activity
+            android:name=".NDIII.NDIIIDetailActivity"
+            android:exported="false" />
+
     </application>
 
 </manifest>

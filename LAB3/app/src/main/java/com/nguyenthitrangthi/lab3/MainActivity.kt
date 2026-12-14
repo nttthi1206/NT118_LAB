@@ -1,47 +1,28 @@
-package com.nguyenthitrangthi.lab3
+package com.nguyenthitrangthi.lab4
 
+import android.content.Intent
 import android.os.Bundle
-import androidx.activity.ComponentActivity
-import androidx.activity.compose.setContent
-import androidx.activity.enableEdgeToEdge
-import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.padding
-import androidx.compose.material3.Scaffold
-import androidx.compose.material3.Text
-import androidx.compose.runtime.Composable
-import androidx.compose.ui.Modifier
-import androidx.compose.ui.tooling.preview.Preview
-import com.nguyenthitrangthi.lab3.ui.theme.LAB3Theme
+import android.widget.Button
+import androidx.appcompat.app.AppCompatActivity
+import com.nguyenthitrangthi.lab4.NDII.NDIIActivity
+import com.nguyenthitrangthi.lab4.NDIII.NDIIIActivity
 
-class MainActivity : ComponentActivity() {
+class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        enableEdgeToEdge()
-        setContent {
-            LAB3Theme {
-                Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    Greeting(
-                        name = "Android",
-                        modifier = Modifier.padding(innerPadding)
-                    )
-                }
-            }
+        setContentView(R.layout.activity_main)
+
+        val btnNdii = findViewById<Button>(R.id.btn_ndii)
+        val btnNdiii = findViewById<Button>(R.id.btn_ndiii)
+
+        btnNdii.setOnClickListener {
+            val intent = Intent(this, NDIIActivity::class.java)
+            startActivity(intent)
         }
-    }
-}
 
-@Composable
-fun Greeting(name: String, modifier: Modifier = Modifier) {
-    Text(
-        text = "Hello $name!",
-        modifier = modifier
-    )
-}
-
-@Preview(showBackground = true)
-@Composable
-fun GreetingPreview() {
-    LAB3Theme {
-        Greeting("Android")
+        btnNdiii.setOnClickListener {
+            val intent = Intent(this, NDIIIActivity::class.java)
+            startActivity(intent)
+        }
     }
 }

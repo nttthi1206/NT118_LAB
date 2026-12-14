@@ -1,4 +1,4 @@
-package com.nguyenthitrangthi.lab3.ui.theme
+package com.nguyenthitrangthi.lab4.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
